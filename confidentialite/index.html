@@ -15,24 +15,28 @@
       <a href="/cgu">CGU</a>
       <a href="/confidentialite" aria-current="page">Confidentialité</a>
       <a href="/suppression-compte">Suppression de compte</a>
+      <a href="/normes-securite-enfants">Sécurité des enfants</a>
   </nav>
 </header>
 <main class="wrap">
 <h1>Politique de confidentialité</h1>
-<p>Dernière mise à jour : 29 septembre 2026</p>
+<p>Dernière mise à jour : 7 octobre 2026</p>
 <p>Cette page explique quelles données SPOTO collecte, pourquoi, combien de temps elles restent chez nous, qui y a accès, et comment faire valoir tes droits. On l&#39;a écrite pour être lue, pas juste publiée : si un passage n&#39;est pas clair, écris-nous (coordonnées en bas de page).</p>
 <p><strong>Le principe à retenir avant tout le reste : SPOTO efface par défaut.</strong> L&#39;essentiel de ce que tu fais sur l&#39;app (statuts, messages, groupes) est supprimé de nos serveurs 24 heures après la fin de ta soirée. Ce n&#39;est pas une case cochée pour la forme, c&#39;est une conséquence directe et vérifiable du fonctionnement du service : une tâche automatique (un « cron ») tourne toutes les heures et supprime ce qui doit l&#39;être. On considère que c&#39;est notre meilleur argument de protection de tes données : ce qui n&#39;existe plus ne peut ni fuiter, ni être scrappé, ni être revendu.</p>
 <h2>1. Qui est responsable de tes données</h2>
 <p>SPOTO est édité par Tristan Mas. Pour toute question sur tes données, contacte-nous à <a href="mailto:tristan.mas@laposte.net">tristan.mas@laposte.net</a>.</p>
 <h2>2. Ce qu&#39;on collecte, pourquoi, et pour combien de temps</h2>
 <h3>Ton compte</h3>
-<p>Pour créer un compte, on te demande ton email (connexion par lien magique, sans mot de passe), puis ton prénom, ton âge, ton genre et une courte bio. On en a besoin pour faire fonctionner le service : t&#39;identifier, te permettre de te connecter, et afficher un profil aux autres personnes présentes dans le même lieu que toi.</p>
+<p>Pour créer un compte, on te demande ton email (connexion par un code à usage unique reçu par email, sans mot de passe), puis ton prénom, ton âge, ton genre et une courte bio. On en a besoin pour faire fonctionner le service : t&#39;identifier, te permettre de te connecter, et afficher un profil aux autres personnes présentes dans le même lieu que toi.</p>
 <p>Ton genre est demandé mais <strong>n&#39;est jamais utilisé pour filtrer, trier ou faire du matching</strong> : c&#39;est un principe produit, pas seulement une promesse marketing (voir les CGU §1).</p>
 <p>Ces données restent tant que ton compte existe. Si tu supprimes ton compte, elles sont effacées immédiatement et intégralement (voir §6).</p>
+<h3>Ta position</h3>
+<p>Si tu l&#39;autorises, l&#39;app lit la position de ton téléphone, <strong>uniquement quand elle est ouverte à l&#39;écran</strong> (jamais en arrière-plan), pour une seule chose : trouver les lieux autour de toi. Les coordonnées sont envoyées à notre serveur, qui s&#39;en sert pour chercher les lieux proches (dans notre base, puis chez Google si besoin, voir §3). <strong>On ne les enregistre pas</strong> dans notre base de données. Elles peuvent en revanche rester quelques jours dans les journaux techniques de notre hébergeur (au plus 7 jours), comme toute requête reçue par un serveur.</p>
+<p>Ce qui est conservé, c&#39;est <strong>le lieu que tu choisis</strong> (le bar, pas tes coordonnées) : avec ton statut, selon la règle ci-dessous (24 heures après sa fin), et dans les statistiques d&#39;usage (13 mois, voir plus bas). Tu peux n&#39;accorder qu&#39;une position approximative : l&#39;app fonctionne de la même façon, avec des résultats moins précis. Si tu refuses tout accès à ta position, l&#39;app ne peut pas te proposer de lieux, ni chercher un lieu par son nom (la recherche se fait autour de toi).</p>
 <h3>Tes statuts (ta présence dans un lieu)</h3>
 <p>Quand tu déclares être présent quelque part (lieu choisi, taille de ton groupe, ambiance recherchée, titre, heure de fin prévue), c&#39;est le cœur du service : sans cette déclaration, personne ne peut te voir.</p>
 <p>Deux champs facultatifs s&#39;y ajoutent si tu les remplis : un <strong>besoin</strong> (« on cherche » : combien de personnes il vous manque et pourquoi, en 80 caractères maximum), visible par les personnes présentes dans le même lieu, et un <strong>repère</strong> (où vous retrouver après avoir rejoint un groupe), visible dans le chat de ton groupe. Ils vivent et meurent avec ton statut, selon la même règle que ci-dessous.</p>
-<p>Un statut est <strong>éphémère</strong> : actif le temps de ta soirée, puis supprimé définitivement 24 heures après sa fin (fermeture ou expiration). Aucune sauvegarde, aucun historique consultable plus tard, ni par toi ni par nous.</p>
+<p>Un statut est <strong>éphémère</strong> : actif le temps de ta soirée, puis supprimé définitivement 24 heures après sa fin (fermeture ou expiration). Aucune sauvegarde, aucun historique consultable plus tard, ni par toi ni par nous. Seule trace qui lui survit : quelques caractéristiques dans les statistiques d&#39;usage (le lieu, la taille du groupe, l&#39;ambiance, la présence ou non d&#39;un titre ou d&#39;une photo, voir plus bas), <strong>jamais son titre ni tes messages</strong>.</p>
 <h3>Ta photo de soirée</h3>
 <p>Tu peux, si tu veux, ajouter <strong>une</strong> photo à ton statut. Elle est facultative : sans elle, ta carte s&#39;affiche normalement et rien ne signale qu&#39;il en manque une.</p>
 <p>Trois choses à savoir, parce qu&#39;elles ne vont pas de soi :</p>
@@ -50,10 +54,11 @@
 <h3>Ta présence « en route »</h3>
 <p>Avant même d&#39;arriver dans un lieu, tu peux signaler que tu es en route. Cette information n&#39;est <strong>jamais montrée individuellement</strong> : elle n&#39;alimente qu&#39;un compteur agrégé (« X personnes en route »), visible seulement à partir d&#39;un seuil de deux personnes, pour ne jamais révéler qui que ce soit isolément. Elle est supprimée automatiquement au bout de 90 minutes maximum, ou immédiatement dès que tu arrives et poses ton statut.</p>
 <h3>Les données de mesure d&#39;usage (statistiques produit)</h3>
-<p>On enregistre certains événements techniques (ouverture de l&#39;app, choix d&#39;un lieu, création d&#39;un statut, groupe formé…) pour comprendre si le service fonctionne comme prévu et pour décider de ses évolutions. On ne fait pas appel à un outil tiers de tracking : ces données restent chez notre hébergeur, pas chez un service d&#39;analytics externe.</p>
+<p>On enregistre certains événements techniques (ouverture de l&#39;app, choix d&#39;un lieu, création d&#39;un statut, groupe formé…) pour comprendre si le service fonctionne comme prévu et pour décider de ses évolutions. Ils sont reliés à ton identifiant de compte et peuvent contenir le lieu choisi et des caractéristiques du statut (taille du groupe, ambiance) ; jamais le texte de tes messages ni de ton titre. On ne fait pas appel à un outil tiers de tracking : ces données restent chez notre hébergeur, pas chez un service d&#39;analytics externe.</p>
 <p><strong>Base légale</strong> : notre intérêt légitime à mesurer l&#39;usage d&#39;un service en phase de lancement, pour savoir s&#39;il fonctionne et comment le faire évoluer. <strong>Durée</strong> : chaque événement est supprimé automatiquement <strong>13 mois</strong> après son enregistrement. Si ton compte est supprimé, ces événements ne sont plus reliés à ton identité (l&#39;identifiant associé est effacé immédiatement), puis disparaissent au terme des 13 mois. Tu peux t&#39;opposer à ce traitement à tout moment en nous écrivant (voir §4).</p>
 <h3>Les notifications push</h3>
 <p>Si tu autorises les notifications, on garde un identifiant technique de ton appareil pour t&#39;envoyer les notifications utiles au service (fin de statut proche, message reçu, demande de groupe, certification). Aucun usage marketing. Cet identifiant est supprimé à la déconnexion ou à la suppression de ton compte.</p>
+<p>Une notification contient ce qu&#39;elle t&#39;annonce : par exemple, pour un message reçu, le prénom de la personne qui t&#39;écrit et le début de son message (80 caractères au plus). Pour arriver sur ton téléphone, ce contenu transite par les services de notification d&#39;Expo et de Google (voir §3).</p>
 <h3>Modération : signalements et blocages</h3>
 <p>Si tu signales quelqu&#39;un ou un message, ou si quelqu&#39;un te signale, on enregistre ce signalement pour le traiter (délai d&#39;engagement : 24 heures) et, si besoin, pour disposer d&#39;une preuve en cas de litige ou de demande d&#39;une plateforme de distribution (Google Play). Le contenu exact du message signalé est conservé même après la purge normale de 24 heures, précisément pour que le signalement reste vérifiable.</p>
 <p><strong>Durée</strong> : un signalement est conservé tant qu&#39;il n&#39;a pas été traité, puis <strong>12 mois</strong> après son traitement, et supprimé automatiquement ensuite. <strong>Si l&#39;auteur ou la cible d&#39;un signalement supprime son compte</strong>, le signalement n&#39;est pas effacé : il est <strong>anonymisé</strong> (le lien vers le compte supprimé est retiré), pour qu&#39;un départ ne puisse ni faire disparaître une plainte, ni permettre à la personne signalée d&#39;effacer les traces la concernant.</p>
@@ -65,12 +70,13 @@
 <h2>3. Qui a accès à tes données (nos sous-traitants)</h2>
 <p>On n&#39;a pas construit SPOTO tout seuls sur nos propres serveurs : comme la quasi-totalité des applications, on s&#39;appuie sur des prestataires techniques. Voici lesquels, et pour quoi faire :</p>
 <ul>
-<li><strong>Supabase</strong> (hébergement de la base de données et de l&#39;authentification), hébergé en Europe (région Irlande/France pour notre projet). C&#39;est là que vivent toutes tes données tant qu&#39;elles existent.</li>
-<li><strong>Resend</strong> (envoi des emails de connexion). Ne reçoit que ton adresse email, le temps d&#39;envoyer le lien de connexion.</li>
-<li><strong>Expo / Firebase Cloud Messaging (FCM)</strong> (livraison des notifications push). Reçoit un identifiant technique de ton appareil, pas de contenu personnel.</li>
-<li><strong>Google Places API</strong> (recherche de lieux). On ne t&#39;expose jamais directement à Google : toutes les recherches passent par notre propre serveur, qui interroge Google de notre côté. Google ne reçoit jamais ta requête directement depuis ton téléphone.</li>
-<li><strong>Sentry</strong> (diagnostic technique en cas de plantage de l&#39;app), actif depuis septembre 2026. Il reçoit la trace technique de l&#39;erreur et le contexte de l&#39;appareil (modèle, version du système et de l&#39;app). Aucun identifiant de compte ne lui est transmis : ni ton nom, ni ton email, ni le contenu de tes messages. Sa durée de conservation exacte sera indiquée ici dès qu&#39;elle aura été vérifiée dans sa console.</li>
+<li><strong>Supabase</strong> (hébergement de la base de données, de l&#39;authentification et des photos), hébergé en France (région Paris pour notre projet). C&#39;est là que vivent toutes tes données tant qu&#39;elles existent. Ses journaux techniques (requêtes reçues) sont conservés au plus 7 jours.</li>
+<li><strong>Resend</strong> (envoi des emails de connexion). Ne reçoit que ton adresse email et le code à usage unique, le temps de te l&#39;envoyer.</li>
+<li><strong>Expo et Google Firebase Cloud Messaging (FCM)</strong> (livraison des notifications push). Reçoivent l&#39;identifiant technique de ton appareil et le contenu de la notification (voir §2, « Les notifications push »), le temps de la livrer.</li>
+<li><strong>Google Places API</strong> (recherche de lieux). Toutes les recherches passent par notre propre serveur, qui interroge Google de notre côté : Google reçoit des coordonnées et, si tu cherches un lieu par son nom, le texte de ta recherche, <strong>sans aucun identifiant te concernant</strong> (ni compte, ni email, ni identifiant d&#39;appareil). Google traite ces requêtes selon ses propres conditions d&#39;utilisation de l&#39;API.</li>
+<li><strong>Sentry</strong> (diagnostic technique et mesure de performance de l&#39;app), hébergé dans l&#39;Union européenne (Allemagne). Il reçoit la trace technique d&#39;une erreur ou d&#39;un ralentissement, le contexte de l&#39;appareil (modèle, version du système et de l&#39;app) et un identifiant d&#39;installation aléatoire généré par Sentry. On retire avant l&#39;envoi les paramètres des adresses de requêtes, pour qu&#39;il ne reçoive ni ton identifiant de compte ni ta position ; il ne reçoit ni ton nom, ni ton email, ni le contenu de tes messages. Conservation : 30 jours.</li>
 </ul>
+<p>Certains de ces prestataires sont établis aux États-Unis (Expo, Google, Resend). Quand tes données y transitent, le transfert est encadré par les garanties prévues par le RGPD : certification au cadre de protection des données UE / États-Unis (Data Privacy Framework) ou clauses contractuelles types de la Commission européenne.</p>
 <p>Aucun de ces prestataires ne reçoit tes données pour son propre compte (revente, publicité) : ils ne les traitent que pour nous rendre le service technique qu&#39;on leur demande. On ne vend, ne loue et ne partage tes données avec aucun tiers à des fins commerciales. Point.</p>
 <h2>4. Tes droits</h2>
 <p>Tes données personnelles, c&#39;est toi qui en gardes le contrôle. Le règlement européen sur la protection des données (RGPD) te donne le droit de :</p>
@@ -90,7 +96,7 @@
 <h2>7. Sécurité</h2>
 <p>Tes données sont protégées par des règles d&#39;accès strictes au niveau de la base de données (chaque utilisateur ne peut lire que ce qui le concerne, appliqué côté serveur, pas seulement dans l&#39;app), et par le chiffrement en transit (HTTPS) sur toutes les communications entre l&#39;app et nos serveurs.</p>
 <h2>8. Modifications de cette politique</h2>
-<p>Cette politique peut évoluer, notamment quand le produit évolue ou quand les deux points signalés au §2 seront tranchés. Toute modification substantielle sera signalée dans l&#39;app.</p>
+<p>Cette politique peut évoluer, notamment quand le produit évolue. Toute modification substantielle sera signalée dans l&#39;app.</p>
 <h2>9. Contact</h2>
 <p>Pour toute question sur cette politique ou pour exercer tes droits : <a href="mailto:tristan.mas@laposte.net">tristan.mas@laposte.net</a>.</p>
 <hr>
