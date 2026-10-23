@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deviens testeur de Spoto à Bordeaux</title>
+<meta name="description" content="Test privé sur Android, 18 ans et plus, à Bordeaux. Dans ta bande, un seul Android suffit.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#171411">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Spoto">
+<meta property="og:title" content="Deviens testeur de Spoto à Bordeaux">
+<meta property="og:description" content="Test privé sur Android, 18 ans et plus, à Bordeaux. Dans ta bande, un seul Android suffit.">
+<meta property="og:url" content="https://spoto.live/testeurs/">
+<meta property="og:image" content="https://spoto.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png">
+<link rel="preload" href="/fonts/BricolageGrotesque_800ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="/"><img src="/logo.png" alt="">Spoto</a>
+  <nav class="legal-links"><a href="/testeurs">Deviens testeur</a></nav>
+</header>
+<main class="wrap landing">
+<p class="kicker">Test privé · Bordeaux · Android</p>
+<h1>Deviens<br><span class="acc">testeur.</span></h1>
+<p class="lead">On ouvre Spoto à une petite bande de Bordelais avant tout le monde. Deux semaines, sur Android.</p>
+
+<h2>Il te faut</h2>
+<ul class="checks">
+  <li><b>Un téléphone Android.</b> Dans ta bande, un seul suffit : un statut compte pour tout le groupe.</li>
+  <li><b>18 ans ou plus.</b></li>
+  <li><b>Sortir de temps en temps à Bordeaux</b>, vers Saint-Pierre, Saint-Rémi ou la Victoire : c’est là que Spoto démarre en premier.</li>
+</ul>
+
+<h2>Comment ça se passe</h2>
+<ol class="steps">
+  <li><b>Rejoins la liste des testeurs</b> avec le compte Google de ton téléphone (bouton ci-dessous).</li>
+  <li><b>Quand le test ouvre, tu reçois le lien Google Play.</b> Tu installes Spoto comme n’importe quelle app.</li>
+  <li><b>Reste inscrit pendant les 14 jours du test</b>, même si tu ne sors pas tous les soirs : c’est la règle de Google pour qu’on puisse ensuite publier l’app.</li>
+  <li><b>Viens aux soirées Spoto</b> : le bar et l’heure sont annoncés sur <a href="https://www.instagram.com/spoto.live/">Instagram</a>.</li>
+</ol>
+<div class="ctas"><a class="btn" id="join" href="https://groups.google.com/g/spoto-testeurs">Rejoindre les testeurs</a></div><p class="lead"><small>Si Google affiche une page d’erreur : menu ⋮ en haut à droite, puis « Ouvrir dans le navigateur ».</small></p><div><script>
+(function () {
+  var a = document.getElementById("join");
+  if (!a || !/Android/i.test(navigator.userAgent)) return;
+  var url = a.getAttribute("href");
+  a.setAttribute("href", "intent://" + url.replace(/^https:\/\//, "") +
+    "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" +
+    encodeURIComponent(url) + ";end");
+})();
+</script></div>
+
+<h2>Et sur iPhone ?</h2>
+<p>Pas encore : Spoto démarre sur Android. Suis <a href="https://www.instagram.com/spoto.live/">@spoto.live</a> pour savoir quand ça arrive. Et si quelqu’un de ta bande a un Android, vous pouvez déjà venir ensemble.</p>
+
+<h2>Tes données</h2>
+<p>Ton adresse ne sert qu’à ce test et sera supprimée à la fin. Pour le reste, tout est dans la <a href="/confidentialite">politique de confidentialité</a>.</p>
+</main>
+<footer class="site">
+  <nav>
+    <a href="https://www.instagram.com/spoto.live/">Instagram</a>
+    <a href="https://www.tiktok.com/@spoto.live">TikTok</a>
+    <a href="/cgu">CGU</a>
+    <a href="/confidentialite">Confidentialité</a>
+    <a href="/suppression-compte">Supprimer ton compte</a>
+    <a href="/normes-securite-enfants">Sécurité des enfants</a>
+  </nav>
+  &copy; 2026 SPOTO.
+</footer>
+</body>
+</html>
