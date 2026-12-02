@@ -27,25 +27,19 @@
   <nav class="legal-links"><a href="/testeurs">Deviens testeur</a></nav>
 </header>
 <main class="wrap landing">
-<p class="kicker">Test privé · Bordeaux · Android</p>
-<h1>Deviens<br><span class="acc">testeur.</span></h1>
-<p class="lead">On ouvre Spoto à une petite bande de Bordelais avant tout le monde. Deux semaines, sur Android.</p>
+<p class="kicker">Bordeaux · Android · 18+ · gratuit</p>
+<h1>Teste Spoto<br><span class="acc">en une minute.</span></h1>
+<p class="lead">Le test est ouvert. Deux gestes et c’est installé.</p>
 
-<h2>Il te faut</h2>
-<ul class="checks">
-  <li><b>Un téléphone Android.</b> Dans ta bande, un seul suffit : un statut compte pour tout le groupe.</li>
-  <li><b>18 ans ou plus.</b></li>
-  <li><b>Sortir de temps en temps à Bordeaux</b>, vers Saint-Pierre, Saint-Rémi ou la Victoire : c’est là que Spoto démarre en premier.</li>
-</ul>
-
-<h2>Comment ça se passe</h2>
 <ol class="steps">
-  <li><b>Rejoins la liste des testeurs</b> avec le compte Google de ton téléphone (bouton ci-dessous).</li>
-  <li><b>Quand le test ouvre, tu reçois le lien Google Play.</b> Tu installes Spoto comme n’importe quelle app.</li>
-  <li><b>Reste inscrit pendant les 14 jours du test</b>, même si tu ne sors pas tous les soirs : c’est la règle de Google pour qu’on puisse ensuite publier l’app.</li>
-  <li><b>Viens aux soirées Spoto</b> : le bar et l’heure sont annoncés sur <a href="https://www.instagram.com/spoto.live/">Instagram</a>.</li>
+  <li><b>Rejoins les testeurs</b>, avec le compte Google de ton téléphone.
+    <div class="ctas"><a class="btn" id="join" href="https://groups.google.com/g/spoto-testeurs">1 · Rejoindre les testeurs</a></div></li>
+  <li><b>Installe Spoto</b> depuis Google Play, avec le même compte.
+    <div class="ctas"><a class="btn" href="https://play.google.com/apps/testing/live.spoto.app">2 · Installer sur Google Play</a></div></li>
 </ol>
-<div class="ctas"><a class="btn" id="join" href="https://groups.google.com/g/spoto-testeurs">Rejoindre les testeurs</a></div><p class="lead"><small>Une fois inscrit, tu reçois un e-mail de bienvenue avec la suite. Le lien Google Play s’active dès que Google a validé l’app.</small></p><p class="lead"><small>Si Google affiche une page d’erreur : menu ⋮ en haut à droite, puis « Ouvrir dans le navigateur ».</small></p><div><script>
+<p class="lead"><small>Dans cet ordre : sans l’étape 1, Google Play répond que l’app n’existe pas.
+Si Google affiche une page d’erreur, menu ⋮ en haut à droite, puis « Ouvrir dans le navigateur ».</small></p>
+<script>
 (function () {
   var a = document.getElementById("join");
   if (!a || !/Android/i.test(navigator.userAgent)) return;
@@ -54,10 +48,33 @@
     "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" +
     encodeURIComponent(url) + ";end");
 })();
-</script></div>
+</script>
 
-<h2>Et sur iPhone ?</h2>
-<p>Pas encore : Spoto démarre sur Android. Suis <a href="https://www.instagram.com/spoto.live/">@spoto.live</a> pour savoir quand ça arrive. Et si quelqu’un de ta bande a un Android, vous pouvez déjà venir ensemble.</p>
+<h2>Sur iPhone&nbsp;?</h2>
+<p>Spoto démarre sur Android, mais <b>un seul Android dans ta bande suffit</b> : un statut compte pour tout le groupe. Envoie cette page à ton pote Android, et venez ensemble.</p>
+<div class="ctas"><a class="btn ghost" id="share" href="https://spoto.live/testeurs/">Envoyer à un pote Android</a></div>
+<script>
+(function () {
+  var a = document.getElementById("share");
+  if (!a) return;
+  a.addEventListener("click", function (e) {
+    var url = a.getAttribute("href");
+    var data = {title: "Spoto", text: "Teste Spoto avec nous, il faut un Android :", url: url};
+    if (navigator.share) { e.preventDefault(); navigator.share(data).catch(function () {}); return; }
+    if (navigator.clipboard) {
+      e.preventDefault();
+      navigator.clipboard.writeText(url).then(function () { a.textContent = "Lien copié"; });
+    }
+  });
+})();
+</script>
+
+<h2>Ce qu’on te demande</h2>
+<ul class="checks">
+  <li><b>Avoir 18 ans ou plus.</b></li>
+  <li><b>Rester inscrit 14 jours</b>, même si tu ne sors pas : c’est la règle de Google pour qu’on puisse ensuite publier l’app.</li>
+  <li><b>Venir à une soirée Spoto</b> si tu peux, vers Saint-Pierre, Saint-Rémi ou la Victoire : le bar et l’heure sont annoncés sur <a href="https://www.instagram.com/spoto.live/">Instagram</a>.</li>
+</ul>
 
 <h2>Tes données</h2>
 <p>Ton adresse ne sert qu’à ce test et sera supprimée à la fin. Pour le reste, tout est dans la <a href="/confidentialite">politique de confidentialité</a>.</p>
